@@ -2,7 +2,8 @@
 
 My solutions to [advent of code](https://adventofcode.com/)
 
-* [2025](https://adventofcode.com/2024)
+* [2026](https://adventofcode.com/2026)
+* [2025](https://adventofcode.com/2025)
 * [2024](https://adventofcode.com/2024)
 * [2023](https://adventofcode.com/2023)
 * [2022](https://adventofcode.com/2022)
